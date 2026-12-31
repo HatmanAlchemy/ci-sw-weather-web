@@ -48,8 +48,12 @@
   let nudges = 0, floods = 0;
   const q = new URLSearchParams(location.search), safari = /AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium|Edg/.test(navigator.userAgent),
     gc = q.get('gc') === null || q.get('gc') === '' ? (safari ? 5 : 0) : Number(q.get('gc')), gcMB = Number(q.get('gcmb')) || 256, gcBG = q.get('gcbg') === null || q.get('gcbg') === '' ? 1000 : Number(q.get('gcbg'));
-  if (gc > 0) window.addEventListener('ue-ready', () => {
-    console.log('PAGE GPU_KEPT clean-up nudge on: every ' + gc + ' s, ' + gcMB + ' MB' + (gcBG > 0 ? ', and every ' + gcBG + ' bind groups' : ''));
+  // 31 Dec 2026: from the level's first frame, not from ready: ready waits for the weather warm-up and the ground, which make the most rubbish
+  let nudging = false;
+  const startNudge = () => {
+    if (nudging) return;
+    nudging = true;
+    console.log('PAGE GPU_KEPT clean-up nudge on at ' + (performance.now() / 1000).toFixed(1) + ' s: every ' + gc + ' s, ' + gcMB + ' MB' + (gcBG > 0 ? ', and every ' + gcBG + ' bind groups' : ''));
     let when = performance.now(), made = c.bg;
     const id = setInterval(() => {
       const t = performance.now(), flood = gcBG > 0 && c.bg - made >= gcBG;
@@ -59,7 +63,8 @@
       try { for (let i = 0; i < gcMB; i += 32) new ArrayBuffer(32 * 1048576); nudges++; } catch (e) { console.log('PAGE GPU_KEPT nudge failed: ' + e); }
     }, 250);
     window.addEventListener('ue-stop', () => clearInterval(id), { once: true });
-  }, { once: true });
+  };
+  if (gc > 0) for (const e of ['ue-first-frame', 'ue-ready']) window.addEventListener(e, startNudge, { once: true });
   const MB = (b) => (b / 1048576).toFixed(1);
   // 29 Dec 2026, agreed with Sean: the real frame rate. Dividing submits by 4 gave false low readings, so this counts the pictures the game sends
   // to the screen: a refresh in which it asked for the canvas's next picture is one frame. The time with the page hidden is left out, and a gap
