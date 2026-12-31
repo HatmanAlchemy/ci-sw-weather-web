@@ -14,20 +14,20 @@
 },
 {
 "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.pak",
-"size": 5007306,
-"sha1": "e5d7b0c69bb091c1f32193e27af8d03c61b266d2",
+"size": 5007237,
+"sha1": "2c5623280ce0af387c23d90f04e1768c362fbebe",
 "br": 0
 },
 {
 "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.ucas",
-"size": 44762464,
-"sha1": "bb3da91fe4af62da51b4409c94f678b2197b199a",
+"size": 44395808,
+"sha1": "4cb1630f1f420dd9865f3a06d945f52c0badfed9",
 "br": 0
 },
 {
 "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.utoc",
-"size": 343830,
-"sha1": "b588982ef92c38292cc0bd013f19b6425afedd35",
+"size": 342069,
+"sha1": "f7146bbf85e1695db5374951867098feaed26bc1",
 "br": 0
 },
 {
