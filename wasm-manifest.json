@@ -1,7 +1,7 @@
 [
-  {"path": "/CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.pak", "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.pak", "size": 5007892, "sha1": "1b451ef43c7c66658f64be20d98b186fe81ee81b"},
-  {"path": "/CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.ucas", "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.ucas", "size": 46353920, "sha1": "1c397c909484f76d660a30edfc3d6f3c0f462a11"},
-  {"path": "/CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.utoc", "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.utoc", "size": 346253, "sha1": "c3f74ebaeabe20f67aecb36c54642be4cb44a1a5"},
+  {"path": "/CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.pak", "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.pak", "size": 5007863, "sha1": "cb0bd57f5e05b2476754d1a720e52709cfd2b764"},
+  {"path": "/CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.ucas", "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.ucas", "size": 45965280, "sha1": "94af49d69a4b12be4c004a7b929feeba796bd82d"},
+  {"path": "/CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.utoc", "url": "CI_SW_Wasm_59/Content/Paks/CI_SW_Wasm_59-Wasm_ASTC.utoc", "size": 346039, "sha1": "ef737bf1e76d8c3fdb45184e79f9551f98c39330"},
   {"path": "/CI_SW_Wasm_59/Content/Paks/global.ucas", "url": "CI_SW_Wasm_59/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
   {"path": "/CI_SW_Wasm_59/Content/Paks/global.utoc", "url": "CI_SW_Wasm_59/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
   {"path": "/Engine/Config/StagedBuild_CI_SW_Wasm_59.ini", "url": "Engine/Config/StagedBuild_CI_SW_Wasm_59.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
